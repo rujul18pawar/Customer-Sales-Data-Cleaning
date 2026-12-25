@@ -1,0 +1,12 @@
+
+Order_ID,Customer_Name,Email,Product,Quantity,Unit_Price,Order_Date,City
+101, Rahul Sharma,rahul@gmail.com,Laptop,1,45000,2026-01-05,Nashik
+102,PRIYA PATIL,priya@gmail.com,Mobile,2,15000,2026-01-06,Mumbai
+103,Amit Shah,,Keyboard,3,800,2026-01-07,Pune
+104,Neha Joshi,neha@gmail.com,Mouse,2,500,2026-01-08,nashik
+105,Rahul Sharma,rahul@gmail.com,Laptop,1,45000,2026-01-05,Nashik
+106,  Sneha Desai  ,sneha@gmail.com,Monitor,1,12000,2026-01-09,Mumbai
+107,ROHAN KULKARNI,rohan@gmail.com,Keyboard,,800,2026-01-10,Pune
+108,Meera Patil,meera@gmail.com,Mobile,1,15000,2026-01-11,NASHIK
+109,Arjun More,arjun@gmail.com,Mouse,4,500,2026-01-12,Pune
+110,Kavya Rao,kavya@gmail.com,Laptop,1,45000,2026-01-13,Mumbai
